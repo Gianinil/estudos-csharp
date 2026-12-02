@@ -13,6 +13,7 @@
     <Project Path="01-fundamentos/ConsoleApp1/ConsoleApp1/ConsoleApp1.csproj" />
     <Project Path="01-fundamentos/operadoresComparativos/operadoresComparativos/operadoresComparativos.csproj" />
     <Project Path="01-fundamentos/operadoresLogicos/operadoresLogicos/operadoresLogicos.csproj" />
+    <Project Path="01-fundamentos/Enum/Enum.csproj" />
     <Project Path="01-fundamentos/estruturaCondicional/estruturaCondicional/estruturaCondicional.csproj" />
     <Project Path="01-fundamentos/funcoes/funcoes/funcoes.csproj" />
   </Folder>
