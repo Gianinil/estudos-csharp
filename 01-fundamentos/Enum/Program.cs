@@ -22,9 +22,10 @@ namespace Enum
             Console.WriteLine(txt);
             
             OrderStatus os = System.Enum.Parse<OrderStatus>("Delivered");
-
-            Console.WriteLine(txt);
+            
             Console.WriteLine(os);
+            Console.WriteLine(txt);
+            
         }
     }
 }
