@@ -38,7 +38,7 @@ public class Order
         StringBuilder sb = new StringBuilder();
         sb.AppendLine("Order moment: " + Moment.ToString("dd/MM/yyyy HH:mm:ss"));
         sb.AppendLine("Order status: " + Status);
-        sb.AppendLine("Client: " + Client);
+        sb.AppendLine("Client: " + typeof(Client));
         sb.AppendLine("Order items:");
         foreach (OrderItem item in Items)
         {
